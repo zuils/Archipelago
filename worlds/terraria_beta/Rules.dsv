@@ -158,13 +158,13 @@ Aether;                             ;                                           
 A Shimmer In The Dark;              Achievement;                                Aether;
 Shimmer;                            ;                                           Aether & @shimmer_skips;
 
-// Underworld
-Underworld;                         ;                                           @depth(3);
-It's Getting Hot in Here;           Depth | Depth Achievement;                  Underworld;
-Rock Bottom;                        Depth | Depth Achievement;                  Underworld;
-Obsidian Rose;                      ;                                           Underworld;
-Havocplate;                         Calamity;                                   Underworld;
-Magma Stone;                        ;                                           Underworld;
+// Hell
+Hell;                               ;                                           @depth(3);
+It's Getting Hot in Here;           Depth | Depth Achievement;                  Hell;
+Rock Bottom;                        Depth | Depth Achievement;                  Hell;
+Obsidian Rose;                      ;                                           Hell;
+Havocplate;                         Calamity;                                   Hell;
+Magma Stone;                        ;                                           Hell;
 Obsidian Skull Rose;                ;                                           Tinkerer's Workshop & Lava Charm & Obsidian Skull & Obsidian Rose;
 
 // Evil
@@ -219,7 +219,7 @@ Pumpkin Seeds;                      ;                                           
 Pumpkin;                            ;                                           Pumpkin Seeds | (Shimmer & Cactus);
 Purification Powder;                ;                                           (~@getfixedboi & Dryad) | (Shimmer & Evil Powder);
 Mystic Slime;                       Pet;                                        Purification Powder;
-And Good Riddance!;                 Achievement | Grindy;                       Dryad & Underworld;
+And Good Riddance!;                 Achievement | Grindy;                       Dryad & Hell;
 Acid Rain Tier 1;                   Calamity | Location | Item;                 ((@fargo & Abominationn NPC & Acid Rain Tier 1) | (Eye of Cthulhu | Wall of Flesh | Aquatic Scourge)) & @health(1);
 
 // Crabulon
@@ -236,15 +236,15 @@ Old One's Army Tier 1;              Location | Item;                            
 Meteorite;                          ;                                           (@fargo & Demolitionist & Plantera) | #Evil Boss | Evil Boss | (Shimmer & Meteorite Bar);
 Meteorite Bar;                      ;                                           Meteorite | (Shimmer & Meteor Staff);
 Meteor Hamaxe;                      Hammer(60);                                 Meteorite Bar;
-Hellforge;                          ;                                           Underworld & @pickaxe(60);
-Hellstone;                          ;                                           (@fargo & Demolitionist & Plantera) | (Underworld & (@pickaxe(65) | Wall of Flesh)) | (Shimmer & (Hellstone Bar | Infernal Suevite));
+Hellforge;                          ;                                           Hell & @pickaxe(60);
+Hellstone;                          ;                                           (@fargo & Demolitionist & Plantera) | (Hell & (@pickaxe(65) | Wall of Flesh)) | (Shimmer & (Hellstone Bar | Infernal Suevite));
 Hellstone Bar;                      ;                                           Hellforge & Hellstone & Obsidian;
 Fiery Greatsword;                   ;                                           Hellstone Bar;
 Molten Hamaxe;                      Hammer(70);                                 Hellstone Bar;
 Molten Pickaxe;                     Pickaxe(100);                               Hellstone Bar;
 Miner for Fire;                     Achievement;                                Molten Pickaxe;
 Hot Reels!;                         Achievement;                                Hellstone Bar & Bug Net & Cavern;
-Brimstone Slag;                     Calamity;                                   Underworld & @pickaxe(100);
+Brimstone Slag;                     Calamity;                                   Hell & @pickaxe(100);
 
 // Goblin Army
 Goblin Army;                        Location | Item;                            Orb & @health(1);
@@ -326,7 +326,7 @@ Night's Edge;                       ;                                           
 Deviantt;                           Fargo | Location | Item | Goal;             ((Deviantt NPC & Deviantt) | (Altar & Blood Moon)) & @health(1);
 # deviantt
 Deviating Energy;                   Fargo;                                      #Deviantt;
-Wall of Flesh;                      Location | Item(Hardmode) | Goal;           ((@fargo & Mutant NPC & Wall of Flesh) | Guide) & Underworld & @health(1);
+Wall of Flesh;                      Location | Item(Hardmode) | Goal;           ((@fargo & Mutant NPC & Wall of Flesh) | Guide) & Hell & @health(1);
 # wall_of_flesh
 Pwnhammer;                          Hammer(80);                                 #Wall of Flesh;
 Emblem;                             ;                                           #Wall of Flesh | (Shimmer & (Avenger Emblem | (@calamity & (Mechanical Glove | Celestial Emblem | Statis' Blessing))));
@@ -343,7 +343,7 @@ Megaphone;                          ;                                           
 Pocket Mirror;                      ;                                           (Wall of Flesh & Underground) | (Shimmer & Blindfold);
 Trifold Map;                        ;                                           Wall of Flesh | (Shimmer & Fast Clock);
 The Plan;                           ;                                           Tinkerer's Workshop & Trifold Map & Fast Clock;
-Tax Collector;                      Npc;                                        (Purification Powder & Wall of Flesh & Underworld) | @getfixedboi;
+Tax Collector;                      Npc;                                        (Purification Powder & Wall of Flesh & Hell) | @getfixedboi;
 Spider Fangs;                       ;                                           Wall of Flesh & Spider Nest;
 Spider Armor;                       Armor Minions(3);                           Spider Fangs;
 Cross Necklace;                     ;                                           Wall of Flesh & Underground;
@@ -372,7 +372,7 @@ Soul of Light;                      ;                                           
 Meteor Staff;                       ;                                           Hardmode Anvil & Meteorite Bar & Pixie Dust & Soul of Light;
 Blessed Apple;                      ;                                           Hallow;
 Rod of Discord;                     ;                                           Hallow & Cavern;
-Gelatin World Tour;                 Achievement | Time | Rare;                  Underworld & Dungeon & Wall of Flesh & Hallow & #King Slime;
+Gelatin World Tour;                 Achievement | Time | Rare;                  Hell & Dungeon & Wall of Flesh & Hallow & #King Slime;
 Soul of Flight;                     ;                                           Wall of Flesh | (@getfixedboi & #Duke Fishron);
 Head in the Clouds;                 Achievement;                                @rare | (Soul of Flight & ((Hardmode Anvil & (Soul of Light | Soul of Night | Pixie Dust | Wall of Flesh | Solar Eclipse | @mech_boss(1) | Plantera | Spectre Bar | #Golem)) | (Shroomite Bar & Autohammer) | #Mourning Wood | #Pumpking)) | (Steampunker & (Wall of Flesh | Golem)) | (Wall of Flesh & Plantera & Witch Doctor) | (Solar Eclipse & Plantera) | #Everscream | (#Old One's Army Tier 3 | (@fargo & #Betsy)) | #Empress of Light | #Duke Fishron | (Fragment & Luminite Bar & Ancient Manipulator);
 Bunny;                              Pet;                                        Zoologist & Wall of Flesh; // Extremely simplified
@@ -383,7 +383,7 @@ Lunic Eye;                          Calamity;                                   
 Titan Heart;                        Calamity;                                   Astral Infection;
 Essence of Sunlight;                Calamity;                                   Wall of Flesh | #Golem | (Shimmer & Core of Calamity);
 Essence of Eleum;                   Calamity;                                   Wall of Flesh | #Frost Legion | Cryogen | #Cryogen | (Shimmer & Core of Calamity);
-Essence of Havoc;                   Calamity;                                   (Wall of Flesh & Underworld) | #Calamitas Clone | #Brimstone Elemental | (Shimmer & (Core of Calamity & Ruin Medallion));
+Essence of Havoc;                   Calamity;                                   (Wall of Flesh & Hell) | #Calamitas Clone | #Brimstone Elemental | (Shimmer & (Core of Calamity & Ruin Medallion));
 Dreadnautilus;                      Calamity | Location | Item;                 Wall of Flesh & @health(1);
 Don't Dread on Me;                  Not Calamity | Achievement | Time;          Wall of Flesh & @health(1);
 Hardmode Giant Clam;                Calamity | Location | Item;                 #Giant Clam & Wall of Flesh;
@@ -416,7 +416,7 @@ Hardmode Forge;                     ;                                           
 Adamantite Bar;                     ;                                           (Hardmode Forge & Adamantite Ore) | (Wall of Flesh & @fishing & @mech_boss(2));
 Adamantite Pickaxe;                 Pickaxe(180);                               Hardmode Anvil & Adamantite Bar;
 Forbidden Armor;                    Armor Minions(2);                           Hardmode Anvil & Adamantite Bar & Forbidden Fragment;
-Infernal Suevite;                   Calamity;                                   (Underworld & @pickaxe(150)) | Brimstone Elemental;
+Infernal Suevite;                   Calamity;                                   (Hell & @pickaxe(150)) | Brimstone Elemental;
 Unholy Core;                        Calamity;                                   Infernal Suevite & Hellstone;
 Ruin Medallion;                     Calamity;                                   (Hardmode Anvil & Coin of Deceit & Unholy Core & Essence of Havoc) | (Shimmer & Dark Matter Sheath);
 Aquatic Scourge;                    Calamity | Location | Item;                 @health(2);
@@ -660,7 +660,7 @@ Meowmere;                           ;                                           
 Star Wrath;                         ;                                           #Moon Lord;
 Exodium Cluster;                    Calamity;                                   (Moon Lord & (Wall of Flesh | @pickaxe(225))) | (Shimmer & Uelibloom Ore);
 Normality Relocator;                Calamity;                                   Hardmode Anvil & Rod of Discord & Exodium Cluster & Fragment;
-Unholy Essence;                     Calamity;                                   (Moon Lord & (Underworld | Hallow)) | #Providence, the Profaned Goddess | (@getfixedboi & Plantera);
+Unholy Essence;                     Calamity;                                   (Moon Lord & (Hell | Hallow)) | #Providence, the Profaned Goddess | (@getfixedboi & Plantera);
 Necroplasm;                         Calamity;                                   (Moon Lord & (Dungeon | Wall of Flesh)) | #Polterghast | (Shimmer & #The Devourer of Gods);
 Fragments of Another World;         Calamity | Minions(1);                      Hardmode Anvil & Exodium Cluster & Navyplate & Necroplasm;
 Arctic Diving Gear;                 ;                                           Tinkerer's Workshop;
@@ -686,16 +686,16 @@ Mark of Providence;                 Calamity;                                   
 Uelibloom Ore;                      Calamity;                                   (Cavern & Providence, the Profaned Goddess) | (Shimmer & (Auric Ore | Uelibloom Bar));
 Uelibloom Bar;                      Calamity;                                   (Hardmode Forge & Uelibloom Ore) | (Cavern & Providence, the Profaned Goddess);
 Blossom Pickaxe;                    Calamity | Pickaxe(250);                    Hardmode Anvil & Uelibloom Bar;
-Voltage Regulation System;          Calamity;                                   Underworld & Hardmode Anvil & Cavern & Mysterious Circuitry & Dubious Plating & Uelibloom Bar & Luminite Bar & Advanced Display;
+Voltage Regulation System;          Calamity;                                   Hell & Hardmode Anvil & Cavern & Mysterious Circuitry & Dubious Plating & Uelibloom Bar & Luminite Bar & Advanced Display;
 Tarragon Armor;                     Calamity | Armor Minions(3);                Hardmode Anvil & Uelibloom Bar & Divine Geode;
 Necromantic Geode;                  Calamity;                                   #Ravager & Providence, the Profaned Goddess;
-Bloodstone;                         Calamity;                                   (Underworld & Providence, the Profaned Goddess) | Necromantic Geode;
+Bloodstone;                         Calamity;                                   (Hell & Providence, the Profaned Goddess) | Necromantic Geode;
 
 // Champions
 Sigil of Champions;                 Fargo;                                      (Mutant NPC & Eridanus, Champion of Cosmos) | (Ancient Manipulator & Hellstone Bar & Frost Core & Soul of Light & Soul of Night & Forbidden Fragment & Luminite Bar & (~@calamity | Divine Geode));
 Champion of Timber;                 Fargo | Location | Item;                    Sigil of Champions & @health(4);
 Champion of Terra;                  Fargo | Location | Item;                    Sigil of Champions & Underground & @health(4);
-Champion of Earth;                  Fargo | Location | Item;                    Sigil of Champions & Underworld & @health(4);
+Champion of Earth;                  Fargo | Location | Item;                    Sigil of Champions & Hell & @health(4);
 Champion of Nature;                 Fargo | Location | Item;                    Sigil of Champions & Underground &@health(4);
 Champion of Life;                   Fargo | Location | Item;                    Sigil of Champions & Hallow & @health(4);
 Champion of Death;                  Fargo | Location | Item;                    Sigil of Champions & @health(4);
@@ -707,7 +707,7 @@ Storm Weaver;                       Calamity | Location | Item;                 
 Armored Shell;                      Calamity;                                   #Storm Weaver;
 Ceaseless Void;                     Calamity | Location | Item;                 Dungeon & Mark of Providence & @health(5);
 Dark Plasma;                        Calamity;                                   #Ceaseless Void;
-Signus, Envoy of the Devourer;      Calamity | Location | Item;                 Underworld & Mark of Providence & @health(5);
+Signus, Envoy of the Devourer;      Calamity | Location | Item;                 Hell & Mark of Providence & @health(5);
 Twisting Nether;                    Calamity;                                   #Signus, Envoy of the Devourer | (Shimmer & Occult Skull Crown);
 
 // Polterghast
@@ -974,7 +974,7 @@ Fishron Wings;                      ;                                           
 Betsy Wings;                        ;                                           #Betsy;
 Festive Wings;                      ;                                           #Everscream;
 Tattered Fairy Wings;               ;                                           Hardmode Anvil & Soul of Flight & #Pumpking;
-Flame Wings;                        ;                                           Hardmode Anvil & Underworld & Soul of Flight & Wall of Flesh & @mech_boss(1);
+Flame Wings;                        ;                                           Hardmode Anvil & Hell & Soul of Flight & Wall of Flesh & @mech_boss(1);
 Gravity Globe;                      ;                                           #Moon Lord;
 Celestial Starboard;                ;                                           #Moon Lord;
 Tarragon Wings;                     Calamity;                                   Hardmode Anvil & Soul of Flight & Uelibloom Bar;
@@ -1099,7 +1099,7 @@ Sniper's Soul;                      Fargo;                                      
 Gray Zapinator;                     ;                                           Traveling Merchant & (Eye of Cthulhu | Evil Boss | Queen Bee | Skeletron | Wall of Flesh);
 Weather Pain;                       ;                                           #Deerclops;
 Water Bolt;                         ;                                           Dungeon;
-Flamelash;                          ;                                           Dungeon & Underworld;
+Flamelash;                          ;                                           Dungeon & Hell;
 Apprentice's Essence;               Fargo;                                      Tinkerer's Workshop & Gray Zapinator & Weather Pain & Water Bolt & Flamelash & Emblem & Hallowed Bar;
 Celestial Cuffs;                    ;                                           Tinkerer's Workshop;
 Mana Cloak;                         ;                                           Tinkerer's Workshop & Mana Flower & Wall of Flesh;
