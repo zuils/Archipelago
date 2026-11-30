@@ -343,7 +343,7 @@ Megaphone;                          ;                                           
 Pocket Mirror;                      ;                                           (Wall of Flesh & Underground) | (Shimmer & Blindfold);
 Trifold Map;                        ;                                           Wall of Flesh | (Shimmer & Fast Clock);
 The Plan;                           ;                                           Tinkerer's Workshop & Trifold Map & Fast Clock;
-Tax Collector;                      Npc;                                        (Purification Powder & Wall of Flesh & Underground) | @getfixedboi;
+Tax Collector;                      Npc;                                        (Purification Powder & Wall of Flesh & Underworld) | @getfixedboi;
 Spider Fangs;                       ;                                           Wall of Flesh & Spider Nest;
 Spider Armor;                       Armor Minions(3);                           Spider Fangs;
 Cross Necklace;                     ;                                           Wall of Flesh & Underground;
